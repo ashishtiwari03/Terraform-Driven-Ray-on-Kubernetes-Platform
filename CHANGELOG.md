@@ -11,7 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat: Implemented Multi-AZ pod Topology Spread Constraints for Ray workers (#17)
 - feat: Provisioned Velero for AWS S3 automated cluster backups and DRS (#17)
 - feat: Tuned KubeRay autoscaler idleTimeout down to 30s for FinOps (#17)
-
+ 
+### Chore
+- Removed unused placeholder files `scripts/fix_issue_33.py` and `tests/test_issue_33.py`
+  
 ## [Unreleased] - Phase 2.1
 ### Added
 - MIT License headers to all operational scripts.
